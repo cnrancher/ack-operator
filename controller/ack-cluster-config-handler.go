@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	ackapi "github.com/alibabacloud-go/cs-20151215/v7/client"
+	ackapi "github.com/alibabacloud-go/cs-20151215/v8/client"
 	util "github.com/alibabacloud-go/tea-utils/v2/service"
 	"github.com/alibabacloud-go/tea/tea"
 	"github.com/cnrancher/ack-operator/internal/ack"

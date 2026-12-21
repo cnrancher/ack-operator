@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strconv"
 
-	ackapi "github.com/alibabacloud-go/cs-20151215/v7/client"
+	ackapi "github.com/alibabacloud-go/cs-20151215/v8/client"
 	"github.com/alibabacloud-go/tea/tea"
 	"github.com/cnrancher/ack-operator/internal/ack"
 	ackv1 "github.com/cnrancher/ack-operator/pkg/apis/ack.pandaria.io/v1"

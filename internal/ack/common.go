@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	ackapi "github.com/alibabacloud-go/cs-20151215/v7/client"
+	ackapi "github.com/alibabacloud-go/cs-20151215/v8/client"
 	"github.com/alibabacloud-go/tea/tea"
 	ackv1 "github.com/cnrancher/ack-operator/pkg/apis/ack.pandaria.io/v1"
 	"k8s.io/apimachinery/pkg/util/wait"
